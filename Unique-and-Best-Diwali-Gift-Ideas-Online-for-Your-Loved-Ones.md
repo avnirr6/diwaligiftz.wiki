@@ -13,6 +13,6 @@ Pooja thali is an essential of everyday use for worshipping god so this is a bes
 Apart from all these gift ideas there is one more thing that is the main element of the festival and that is earthen lamp called Diya so you can buy candles or diyas online where you will get huge collection of attractive and decorated Diyas and candles. Pick the best gift for your loved ones and send Diwali gifts to India online along with enticing sweets hampers, chocolate hampers or dryfruits hampers. 
 
 [http://www.diwaligiftz.com/](http://www.diwaligiftz.com/)
-[Diwali Sweets Hampers](http://www.diwaligiftz.com/diwali-chocolates-hampers.php)
+[Diwali chocolates Hampers](http://www.diwaligiftz.com/diwali-chocolates-hampers.php)
 [Diwali Sweets Hampers](http://www.diwaligiftz.com/diwali-sweets-hampers.php)
 [Diwali Dryfruits Hampers](http://www.diwaligiftz.com/diwali-dryfruits-hampers.php)
